@@ -120,6 +120,8 @@ For samples from the external open-source study, the following table maps the me
 | HD54 | [`ERR4341949`](https://www.ebi.ac.uk/ena/browser/view/ERR4341949) |
 | HD55 | [`ERR4341950`](https://www.ebi.ac.uk/ena/browser/view/ERR4341950) |
 
+It is possible to download the conversion table in CSV format from  [`ERR_table.csv`](ERR_table.csv).
+
 Lastly, for this dataset, we remove the naive patients, who will not appear in the future scripts.
 
 Once completed, 4 RDS files will be created:
