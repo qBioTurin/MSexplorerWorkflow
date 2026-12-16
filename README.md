@@ -78,6 +78,48 @@ For any additional info or issues, please refer to the SegataLab [github page](h
 
 This script takes as input the biom file created by [bracken](https://github.com/jenniferlu717/Bracken) and the metadata of your files in CSV format. Once uploaded, the user must define a type for each column. This step is only necessary if the metadata differs from the one provided in this script. Additionally, if a custom input is used, it may be necessary to change the OTU table column names.
 
+For samples from the external open-source study, the following table maps the metadata sample IDs to the ENA accessions. The **study accession** is [`PRJEB39223`](https://www.ebi.ac.uk/ena/browser/view/PRJEB39223), and the values in the second column are the **ENA run accessions** (ERR) used to retrieve the FASTQ files. The secondary study accession is [`ERP122716`](https://www.ebi.ac.uk/ena/browser/view/ERP122716).
+
+| Sample ID | ENA run accession (ERR) |
+|---|---|
+| HD19 | [`ERR4330046`](https://www.ebi.ac.uk/ena/browser/view/ERR4330046) |
+| HD20 | [`ERR4330063`](https://www.ebi.ac.uk/ena/browser/view/ERR4330063) |
+| HD21 | [`ERR4330071`](https://www.ebi.ac.uk/ena/browser/view/ERR4330071) |
+| HD22 | [`ERR4330072`](https://www.ebi.ac.uk/ena/browser/view/ERR4330072) |
+| HD23 | [`ERR4330106`](https://www.ebi.ac.uk/ena/browser/view/ERR4330106) |
+| HD24 | [`ERR4330111`](https://www.ebi.ac.uk/ena/browser/view/ERR4330111) |
+| HD25 | [`ERR4333879`](https://www.ebi.ac.uk/ena/browser/view/ERR4333879) |
+| HD26 | [`ERR4333941`](https://www.ebi.ac.uk/ena/browser/view/ERR4333941) |
+| HD27 | [`ERR4333958`](https://www.ebi.ac.uk/ena/browser/view/ERR4333958) |
+| HD28 | [`ERR4333961`](https://www.ebi.ac.uk/ena/browser/view/ERR4333961) |
+| HD29 | [`ERR4334017`](https://www.ebi.ac.uk/ena/browser/view/ERR4334017) |
+| HD30 | [`ERR4334044`](https://www.ebi.ac.uk/ena/browser/view/ERR4334044) |
+| HD31 | [`ERR4334065`](https://www.ebi.ac.uk/ena/browser/view/ERR4334065) |
+| HD32 | [`ERR4334084`](https://www.ebi.ac.uk/ena/browser/view/ERR4334084) |
+| HD33 | [`ERR4334132`](https://www.ebi.ac.uk/ena/browser/view/ERR4334132) |
+| HD34 | [`ERR4334171`](https://www.ebi.ac.uk/ena/browser/view/ERR4334171) |
+| HD35 | [`ERR4334201`](https://www.ebi.ac.uk/ena/browser/view/ERR4334201) |
+| HD36 | [`ERR4334219`](https://www.ebi.ac.uk/ena/browser/view/ERR4334219) |
+| HD37 | [`ERR4334225`](https://www.ebi.ac.uk/ena/browser/view/ERR4334225) |
+| HD38 | [`ERR4334253`](https://www.ebi.ac.uk/ena/browser/view/ERR4334253) |
+| HD39 | [`ERR4335098`](https://www.ebi.ac.uk/ena/browser/view/ERR4335098) |
+| HD40 | [`ERR4335137`](https://www.ebi.ac.uk/ena/browser/view/ERR4335137) |
+| HD41 | [`ERR4335169`](https://www.ebi.ac.uk/ena/browser/view/ERR4335169) |
+| HD42 | [`ERR4335257`](https://www.ebi.ac.uk/ena/browser/view/ERR4335257) |
+| HD43 | [`ERR4335259`](https://www.ebi.ac.uk/ena/browser/view/ERR4335259) |
+| HD44 | [`ERR4335281`](https://www.ebi.ac.uk/ena/browser/view/ERR4335281) |
+| HD45 | [`ERR4335315`](https://www.ebi.ac.uk/ena/browser/view/ERR4335315) |
+| HD46 | [`ERR4341695`](https://www.ebi.ac.uk/ena/browser/view/ERR4341695) |
+| HD47 | [`ERR4341716`](https://www.ebi.ac.uk/ena/browser/view/ERR4341716) |
+| HD48 | [`ERR4341722`](https://www.ebi.ac.uk/ena/browser/view/ERR4341722) |
+| HD49 | [`ERR4341723`](https://www.ebi.ac.uk/ena/browser/view/ERR4341723) |
+| HD50 | [`ERR4341772`](https://www.ebi.ac.uk/ena/browser/view/ERR4341772) |
+| HD51 | [`ERR4341784`](https://www.ebi.ac.uk/ena/browser/view/ERR4341784) |
+| HD52 | [`ERR4341884`](https://www.ebi.ac.uk/ena/browser/view/ERR4341884) |
+| HD53 | [`ERR4341923`](https://www.ebi.ac.uk/ena/browser/view/ERR4341923) |
+| HD54 | [`ERR4341949`](https://www.ebi.ac.uk/ena/browser/view/ERR4341949) |
+| HD55 | [`ERR4341950`](https://www.ebi.ac.uk/ena/browser/view/ERR4341950) |
+
 Lastly, for this dataset, we remove the naive patients, who will not appear in the future scripts.
 
 Once completed, 4 RDS files will be created:
